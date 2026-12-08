@@ -53,7 +53,7 @@ AI may retrieve, compare, summarize, and question evidence. It may not manufactu
 
 ## Source of truth
 
-Once this repository is published, its default branch is the canonical current record. A commit is the immutable reference for a particular version. Chat transcripts, AI memory, exported bundles, and convenience copies may help discovery but do not supersede the repository.
+This repository's default branch is the canonical current record. A commit is the immutable reference for a particular version. Chat transcripts, AI memory, exported bundles, and convenience copies may help discovery but do not supersede the repository.
 
 Material changes should:
 

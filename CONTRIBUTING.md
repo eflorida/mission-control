@@ -23,4 +23,4 @@ Every material change should include:
 - a `CHANGELOG.md` entry;
 - a statement of unresolved questions or a justified declaration that none remain.
 
-The repository license and public contribution policy will be finalized before public publication.
+The repository is public, but its license and long-term public contribution policy have not yet been finalized.

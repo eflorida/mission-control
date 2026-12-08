@@ -13,6 +13,7 @@ Mission Control now treats the engineering substrate as a first-class control su
 | README | Expanded the top-level overview and linked the authoritative repository map. |
 | New Document Index | Added file paths, titles, roles, descriptions, and recommended reading paths for the complete repository. |
 | Repository governance | Required contributors and agents to maintain the index when files or document roles change. |
+| Repository publication | Established the public GitHub repository as the canonical current record; license and long-term public contribution policy remain unresolved. |
 
 The model does not require generalized infrastructure for every defect and does not replace architectural judgment with rigid enforcement. It prefers deterministic controls when the decision is reliable, proportional, maintainable, and governed.
 
