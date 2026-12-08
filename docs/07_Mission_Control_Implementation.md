@@ -378,13 +378,15 @@ Do not prescribe an organization-wide migration or autonomy target.
 
 This method can operate in documents and existing systems. A future guided product can make the assessment and artifact creation easier, but that product is not a prerequisite for implementation.
 
+For a repository-based first implementation, use [Repository-Native Mission Control](../guides/Repository-Native-Mission-Control.md). It provides a minimal layout, authority map, state/history rules, evidence-storage guidance, and an automation path. The repository's [templates](../templates/README.md) and [reference loops](../reference/loops/README.md) can be adapted without adopting a new platform.
+
 ## 13. Relationship to the book and document suite
 
 The book's reader journey is: recognize the problem and want a solution; understand and connect with Mission Control; make an informed commitment; then implement it in the organization they actually have.
 
 The implementation part should give readers these worksheets, contrasting organizational starting situations, a worked first loop, examples of setbacks and corrections, and evidence-based expansion decisions. It should leave them with a concrete first adoption goal and a way to learn what comes next.
 
-The operating model owns the principle of progressive enhancement and leadership's investment responsibilities. Autonomous Flight owns execution and authority. Agentic Loop Architecture owns the contracts and evaluation controls. This document owns the method for mapping those principles to an organization's starting conditions. Flight Deck exposes the resulting state, evidence, and decisions. The book explains and teaches these ideas without creating a competing methodology.
+The operating model owns the principle of progressive enhancement and leadership's investment responsibilities. Autonomous Flight owns execution and authority. Agentic Loop Architecture owns the contracts and evaluation controls. Operational State and Delivery Control owns state dimensions, delivery transitions, role and handoff semantics, and evidence-bundle conventions. This document owns the method for mapping those principles to an organization's starting conditions. Flight Deck exposes the resulting state, evidence, and decisions. The book explains and teaches these ideas without creating a competing methodology.
 
 ## 14. First implementation is ready to begin when
 

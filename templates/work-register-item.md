@@ -1,0 +1,10 @@
+# Work Item: [stable ID]
+
+- **Goal:** [Goal Contract]
+- **Description:** [bounded work]
+- **Dependencies:** [IDs or none]
+- **Owner or claim:** [party and claim expiry]
+- **Next action:** [one action]
+- **State:** [ready | claimed | blocked | waiting | done | cancelled]
+- **Closure condition:** [observable condition]
+- **Closure evidence:** [reference when done]

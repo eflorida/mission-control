@@ -43,11 +43,13 @@ The **Goal Contract** is the versioned agreement. The **Goal State** is the curr
 | Record | Minimum useful content |
 |---|---|
 | Goal Contract | Owner and decision authority, Problem, Success, scope and exclusions, observable completion conditions, required evidence, permitted actions, budget or timebox, escalation and stop rules, Landing authority. |
-| Goal State | Current status, owner, next action or causal gap, active round, blockers, evidence links, and pending decisions. |
+| Goal State | Goal lifecycle plus relevant round, delivery, evidence, decision, and exposure state; owner; revision and environment; next action or causal gap; blockers; and evidence links. |
 | Implementation plan | Selected approach, affected surfaces, sequence, risks, verification, and rollout or recovery where applicable. |
 | Decision and evidence | What was observed, source or revision, who decided, rationale, and any exception with its owner and revisit trigger. |
 
 The approved Goal Contract controls changes to success criteria. A build agent can propose completion once the evidence is assembled. Only the authority specified in the contract can mark the goal **landed**. Keep evidence and decisions where the next person or agent can resume without the original conversation.
+
+Do not use one status to hide distinct facts. Implementation, branch publication, review, merge, deployment, promotion, activation, observation, and Landing are separate transitions unless the contract explicitly couples low-risk steps. A handoff completes when its recipient accepts, returns, rejects, or routes it—not when the sender posts an artifact.
 
 ## 4. Design and operate a loop
 
@@ -61,7 +63,7 @@ Define:
 2. **Work and authority.** Accountable owner, executor, allowed actions, and protected surfaces. State what the executor may change, what it may propose, and what stays frozen for the run.
 3. **Evaluation.** Preconditions, retained constraints, evidence of the intended effect, and who judges uncertain cases.
 4. **Output.** The artifact a recipient can use, its provenance, and the evidence attached to it.
-5. **Transfer.** Recipient, acceptance conditions, ownership transfer, and how to prevent duplicate actions. Triage can return for information, reject, route, investigate, or escalate.
+5. **Transfer.** Recipient, acceptance conditions, ownership transfer, and how to prevent duplicate actions. The recipient records acceptance, return, rejection, or routing; notification alone is not acceptance. Triage can return for information, reject, route, investigate, or escalate.
 6. **Recovery.** Time and retry limits, stop rules, escalation, and how the work continues if the agent or integration is unavailable.
 
 For goal-directed development, use a reproducible baseline. Verify the served revision, configuration, services, and fixtures needed for evaluation. An invalid run routes to environment or harness recovery. A valid failure informs the next causal gap. Keep three judgments distinct:

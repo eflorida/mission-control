@@ -89,6 +89,10 @@ The control plane must survive conversation loss and context compression. Durabl
 
 Sessions are disposable. Control state and evidence are not.
 
+Goal lifecycle, round state, delivery state, evidence state, decision state, and exposure state are separate dimensions. A Loop Contract names only the dimensions and transitions relevant to its work. This prevents a successful implementation evaluation from implying review acceptance, deployment, activation, or Landing.
+
+A transfer completes only when the named recipient records `accepted`, `returned`, `rejected`, or `routed`. Publication, notification, and pull-request creation may initiate the transfer but cannot stand in for recipient acceptance. See [Operational State and Delivery Control](12_Operational_State_and_Delivery_Control.md).
+
 Governor responsibilities:
 - Policy
 - Routing

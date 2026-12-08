@@ -12,6 +12,8 @@ Before proposing a change, identify whether it is:
 
 Methodology changes should explain the problem, supporting evidence, affected definitions, authority implications, and expected cross-document impact. Examples and research should not be phrased as governing rules.
 
+Templates and reference loops apply the canonical model. Keep them generalized, link them to the governing document, and do not let a template introduce new authority or a mandatory stage sequence.
+
 Keep proposals concise. Prefer a focused change with an explicit rationale over a broad AI-generated rewrite. Preserve uncertainty and cite sources for material external claims.
 
 Every material change should include:

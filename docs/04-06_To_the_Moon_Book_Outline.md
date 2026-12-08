@@ -154,6 +154,8 @@ Include an explicitly illustrative weekly PR audit: an agent flags apparent drif
 
 **Reader output:** an evidence review and a justified next decision.
 
+Show operational state without a single overloaded status: the goal can be candidate-complete while review is pending, merged while activation is disabled, or deployed while outcome evidence remains partial. Include a handoff that is returned with conditions so the reader sees why sending work is not the same as transferring accountability.
+
 Include a bounded documentation-foundation mission before substantial app expansion. Demonstrate discovery without a full repository scan, documentation updates with a route change, detection of a deliberately stale map, and evidence that a fresh session can continue. Treat these as proposed illustrative acceptance scenarios rather than measured outcomes. Show initial observability in existing PR and artifact views, followed by Flight Deck integration when warranted.
 
 ### 17. Enhance, expand, and invest
@@ -163,6 +165,8 @@ Demonstrate several possible next moves: improve the current loop, delegate a bo
 Explain how a collection of useful loops can grow into an organization-wide operating model without requiring uniform maturity. Keep authority, compatibility, evidence, and maintenance visible as the system grows.
 
 **Reader output:** an evidence-based adoption backlog, deferred investments with revisit triggers, and the next bounded goal.
+
+Include the progression from repository-native contracts and receipts to validation, generated portfolio views, event-driven agent operation, and Flight Deck. Preserve explicit roles, delegation, release authority, rollback, and observation as throughput grows.
 
 ## Companion tools and narrative devices
 

@@ -70,6 +70,8 @@ Lifecycle (not assessed, pending, current, stale, blocked) is separate from disp
 
 Invalidate evidence when relevant code, docs, governing rules, or evaluation change. PR evidence covers all commits in the proposed change. Pre-commit evidence identifies the staged candidate and any relevant dirty inputs; do not imply it covers unstaged changes. Evidence content is not included in its own candidate hash: exclude the assessment record from hashing, then verify that all other evaluated inputs still match. Prefer existing CI revision/artifact mechanisms to bespoke signing infrastructure.
 
+The general evidence-bundle contract is defined in [Operational State and Delivery Control](12_Operational_State_and_Delivery_Control.md). Change Health adds the knowledge-impact fields above. Large logs, binaries, recordings, and generated reports should normally remain in an artifact system; the durable repository record keeps the summary, stable location, integrity metadata where useful, classification, retention expectation, freshness, and invalidation conditions.
+
 ## Authority and exceptions
 
 The working executor may maintain verified descriptions within scope. Governing intent, architecture decisions, Goal Contracts, and protected tests retain their named authority. Proposed policy revisions and approved exceptions are separately attributable; an implementation cannot edit its rule and claim independent compliance in the same round. Existing free/propose/frozen classifications apply.
@@ -90,3 +92,4 @@ Operator Memory's catalog and consult/build/update pattern are an optional imple
 - [Loop Architecture](05-04_Agentic_Loop_Architecture.md)
 - [Flight Deck thesis](08-project-centric-knowledge-workspace-product-thesis.md)
 - [Codex implementation mission](10_Codex_Mission_Documentation_Health.md)
+- [Operational State and Delivery Control](12_Operational_State_and_Delivery_Control.md)

@@ -1,3 +1,23 @@
+# Operational State and Delivery Control — 2026-12-08
+
+Mission Control now distinguishes outcome, execution, delivery, evidence, decision, and exposure state and includes a repository-native operating kit derived from real project use.
+
+| File or area | Change |
+| --- | --- |
+| New operational-control document | Defined orthogonal state axes, delivery and activation transitions, accepted handoffs, roles and delegation, portfolio projections, evidence bundles, release control, and automation progression. |
+| Operating Model | Replaced the overloaded single status with multidimensional Goal State and added delivery, handoff, personnel, and portfolio semantics. |
+| Autonomous Flight and Loop Architecture | Made delivery transitions and recipient acceptance explicit while preserving candidate-completion and Landing authority. |
+| Implementation and repository guide | Added a repository-native bootstrap layout, authority map, state/history hygiene, work routing, evidence storage, and automation path. |
+| Templates | Added generalized goal, loop, evidence, handoff, work-routing, registry, and role-assignment templates. |
+| Reference loops | Added bounded implementation and delivery/release Loop Contracts. |
+| Flight Deck thesis and book outline | Added multidimensional state, work claims, recipient decisions, release control, and the progression from repository records to an integrated control surface. |
+| Change Health | Connected immediate-change evidence to the general evidence-bundle and artifact-retention model. |
+| Alignment, README, and index | Assigned cross-document ownership and registered every new maintained file and reading path. |
+
+The model does not require every project to use every state axis or delivery step. Registries remain projections of canonical contracts and state, and personnel control supports coordination rather than employee scoring.
+
+---
+
 # Engineering Substrate and Repository Navigation — 2026-12-08
 
 Mission Control now treats the engineering substrate as a first-class control surface and Codebase Stewardship as a continuing operating responsibility.
