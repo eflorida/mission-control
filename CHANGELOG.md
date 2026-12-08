@@ -1,0 +1,60 @@
+# Engineering Substrate and Repository Navigation — 2026-12-08
+
+Mission Control now treats the engineering substrate as a first-class control surface and Codebase Stewardship as a continuing operating responsibility.
+
+| File | Change |
+| --- | --- |
+| Operating Model | Added engineering substrate, deterministic constraint placement, propagation risk, Codebase Stewardship, and substrate readiness for progressive autonomy. |
+| Autonomous Flight | Connected the deterministic floor to substrate controls and added governed routing for recurring foundation weaknesses. |
+| Loop Architecture | Added substrate readiness, a seven-layer constraint model, stronger System Health signals, and industry validation. |
+| Architecture Reference | Defined the codebase and executable environment as a control surface for future human and agent change. |
+| Change Health contract | Added a proportional substrate disposition for repeated or readily propagated failures. |
+| Document Suite Alignment | Assigned substrate responsibilities across the methodology and established repository navigation ownership. |
+| README | Expanded the top-level overview and linked the authoritative repository map. |
+| New Document Index | Added file paths, titles, roles, descriptions, and recommended reading paths for the complete repository. |
+| Repository governance | Required contributors and agents to maintain the index when files or document roles change. |
+
+The model does not require generalized infrastructure for every defect and does not replace architectural judgment with rigid enforcement. It prefers deterministic controls when the decision is reliable, proportional, maintainable, and governed.
+
+---
+
+# Product Discovery Contract — 2026-12-08
+
+Mission Control now includes an evidence-first Product Feature Discovery Brief and explicitly separates **Problem -> Success -> Solution**.
+
+| File | Change |
+| --- | --- |
+| Operating Model | Added Product discovery and feature shaping as an input to Mission and Goal Contract formation, with explicit solution and AI boundaries. |
+| README | Registered the Product Feature Discovery Brief in the canonical suite. |
+| Document Suite Alignment | Defined discovery and shaping responsibilities across Product, Goal Contracts, Autonomous Flight, Flight Deck, and the book. |
+| Portable Implementation Guide | Added concise guidance for evidence labels, source links, uncertainty, and non-binding solution hypotheses. |
+| New Product Feature Discovery Brief | Added the reusable brief, readiness criteria, Product-to-Engineering transfers, AI policy, review rubric, and compact template. |
+
+The brief is intentionally not a comprehensive PRD, technical design, backlog, or implementation plan. It keeps research and consequential uncertainty visible while preventing AI-generated volume from becoming authority.
+
+Repository migration planning also began. The current Markdown records remain stored in ChatGPT until a GitHub repository's visibility, license, and initial publication are approved. Once published, the repository's default branch should become the single canonical source; ChatGPT copies should be treated as migration history or convenience snapshots rather than a competing authority.
+
+---
+
+# Documentation Health Update — 2026-10-06
+
+All eight supplied documents were reviewed and updated in place. Two new documents define the shared contract and the standalone Codex mission.
+
+| File | Change |
+| --- | --- |
+| Operating Model | Immediate Change Health, knowledge responsibilities, discoverability, authority, and acceptance evidence |
+| Autonomous Flight | Knowledge maintenance within applicable execution and current evidence before transfer |
+| Loop Architecture | Immediate-change contract, full-diff acceptance, deterministic/semantic checks, and dispositions |
+| Architecture Reference | System/app/route navigation, checkable references, and evidence export |
+| Book Outline | Knowledge responsibilities, immediate versus cumulative health, and bounded adoption examples |
+| README | New contract and Codex mission navigation |
+| Alignment | Shared definitions and responsibilities across layers |
+| Flight Deck thesis | Evidence freshness, structural versus semantic status, decisions, exceptions, and permission-filtered visibility |
+| New Change Health contract | Detailed responsibilities, procedure, checks, evidence, authority, and progressive adoption |
+| New Codex mission | Early registration in the active monorepo plan, implementation scope, verification, and handoff |
+
+The active Git repository and plan were not available here; the Codex mission explicitly locates and updates them. No repository implementation or Landing is claimed. Paths and mission numbers are resolved locally, and delivery ordering remains owner-controlled.
+
+The referenced `07_Mission_Control_Implementation.md` was not among the supplied files. Existing links to it are retained. No unseen implementation document was modified; the Codex handoff requires reconciliation with actual repository context.
+
+Operator Memory is optional. The methodology does not depend on its installation.
