@@ -82,6 +82,10 @@ The [Change Health contract](09_Change_Health_and_Knowledge_Maintenance.md) spec
 
 An autonomous system may mark a goal `candidate-complete` when the required evidence has been assembled and the floor remains green. Only the authority named in the Goal Contract may mark it `landed`.
 
+Implementation, branch publication, review, merge, deployment, promotion, activation, and Landing remain separate operational transitions. Autonomous Flight may perform only the transitions granted by its Goal Contract and Loop Contract. Each material transition records the observed target state, evidence, persistent effects, recipient response, and rollback or recovery path. A posted artifact or open pull request is a handoff request until its recipient accepts, returns, rejects, or routes it.
+
+See [Operational State and Delivery Control](12_Operational_State_and_Delivery_Control.md) for the shared state and transition model.
+
 ## Progressive enhancement and execution choices
 
 An organization can establish a Mission Control loop before it delegates execution to AI. Humans, deterministic automation, and agents can operate behind a stable Loop Contract when they satisfy its inputs, boundaries, evaluation, and transfer policy. Human participation is an explicit operating-policy choice, including during initial adoption.

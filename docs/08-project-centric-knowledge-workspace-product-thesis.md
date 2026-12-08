@@ -1104,7 +1104,7 @@ A **Goal Contract** is the stable, versioned object that defines:
 - budget, stop, escalation, and Landing policy;
 - provenance and approved revisions.
 
-**Goal State** is the mutable companion object. It records the current gap, active round, accumulated evidence, failures, blockers, next action, and status. Suggested statuses are `proposed`, `active`, `blocked`, `candidate-complete`, `landed`, and `abandoned`.
+**Goal State** is the mutable companion object. It records the current gap, active round, accumulated evidence, failures, blockers, and next action. It represents goal lifecycle, round, delivery, evidence, decision, and exposure state as separate dimensions when they matter. A change can therefore be merged but inactive, deployed but insufficiently evidenced, or candidate-complete while Landing remains pending.
 
 Plans and tasks describe a revisable route. The Goal Contract describes the outcome. This separation lets an agent discover a better path without gaining permission to redefine success.
 
@@ -1117,9 +1117,15 @@ The Flight Deck should expose at least:
 - which causal gap is being closed next;
 - what requires human judgment, approval, or Landing authority;
 - whether a run was valid, invalid, or blocked by its environment;
-- complete provenance from goal state back to round evidence.
+- complete provenance from goal state back to round evidence;
+- the accountable owner, active claim, pending recipient, and required handoff response;
+- delivery, activation, rollback, and observation state without treating any of them as Landing.
 
 External agents should be able to retrieve the same Goal Contract, Goal State, evidence, and authority boundaries visible in Flight Deck. They should not need privileged access to an internal chat history in order to continue the work safely.
+
+Flight Deck should also expose compact goal and outstanding-work registries as projections of canonical contracts and state. People and agents can claim work, see delegation scope and expiry, and accept, return, reject, or route handoffs. These controls support coordination and accountability; they should not become a hidden employee-ranking system.
+
+Repository-native Markdown and Git records are a valid first control plane. Flight Deck should integrate with those objects and their receipts rather than requiring teams to abandon them or maintain a second source of truth.
 
 ---
 

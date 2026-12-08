@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "mission-control/evidence-manifest/1",
+  "goalId": "G-EXAMPLE-001",
+  "roundId": "R1",
+  "contractVersion": "1.0",
+  "loop": {
+    "id": "bounded-implementation",
+    "version": "1.0"
+  },
+  "evaluated": {
+    "baseRevision": "BASE_REVISION",
+    "candidateRevision": "CANDIDATE_REVISION",
+    "tree": "TREE_IDENTIFIER",
+    "build": "BUILD_IDENTIFIER",
+    "environment": "local-synthetic"
+  },
+  "executor": {
+    "type": "agent",
+    "id": "AGENT_ID"
+  },
+  "evaluator": {
+    "type": "human",
+    "id": "EVALUATOR_ID"
+  },
+  "checks": [
+    {
+      "id": "floor",
+      "status": "pass",
+      "evidence": "artifacts/floor-result"
+    }
+  ],
+  "persistentEffects": [],
+  "limitations": [],
+  "artifacts": [
+    {
+      "uri": "ARTIFACT_URI",
+      "sha256": "SHA256_IF_AVAILABLE",
+      "classification": "internal",
+      "retention": "RETENTION_POLICY"
+    }
+  ],
+  "privacy": {
+    "sensitiveData": false,
+    "reviewed": true
+  },
+  "freshness": {
+    "status": "current",
+    "invalidatedBy": []
+  },
+  "transfer": {
+    "status": "pending",
+    "recipient": "RECIPIENT_ID"
+  }
+}

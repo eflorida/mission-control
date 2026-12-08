@@ -47,9 +47,9 @@ The Goal Contract remains stable during autonomous execution unless its governin
 
 ## Goal State
 
-Goal State is the mutable operational companion to the Goal Contract. It records the active round, current gap, known failures, accumulated evidence, next action, blockers, and status.
+Goal State is the mutable operational companion to the Goal Contract. It records the active round, current gap, known failures, accumulated evidence, next action, blockers, and state.
 
-Recommended statuses are: `proposed`, `active`, `blocked`, `candidate-complete`, `landed`, and `abandoned`.
+Operational state is multidimensional. At minimum, distinguish the goal lifecycle (`proposed`, `active`, `blocked`, `candidate-complete`, `landed`, or `abandoned`) from round, delivery, evidence, decision, and exposure state whenever those dimensions matter. A merged or deployed change can still be awaiting activation, evidence, a recipient decision, or Landing authority. Do not compress these facts into a single optimistic status string.
 
 Goal State enables disposable agent sessions without disposable organizational memory. Every material state claim should retain provenance to the evidence that supports it.
 
@@ -62,6 +62,16 @@ Major concepts:
 - Telemetry
 - Mission Log
 - Landing
+
+See [Operational State and Delivery Control](12_Operational_State_and_Delivery_Control.md) for the canonical state dimensions, role model, handoff semantics, evidence bundles, and delivery transitions.
+
+## Delivery, handoffs, and personnel control
+
+Mission Control governs people, teams, agents, and automation through the same explicit responsibilities and authority boundaries. A Goal Contract names accountable ownership and Landing authority; a Loop Contract names the operator, evaluator, recipient, transition authority, and stop conditions. Delegation records scope, permitted actions, constraints, expiry, and the principal that remains accountable.
+
+A handoff is not complete when work is merely posted. The recipient must accept, return, reject, or route it. Likewise, implementation, branch publication, review, merge, deployment, promotion, activation, observation, and Landing are distinct events. Projects may combine low-risk transitions, but they must not infer outcome completion from a delivery event.
+
+Goal registries and outstanding-work registers help route a portfolio. They remain projections of Goal Contracts, Goal States, and round evidence rather than competing sources of truth. This supports assignment, capacity, escalation, and accountability without turning Mission Control into an employee-scoring or surveillance system.
 
 ## Product discovery and feature shaping
 
