@@ -1,7 +1,7 @@
 # Change Health and Knowledge Maintenance
 
 Status: adopted methodology contract; repository implementation is a separate mission.
-Updated: 2026-12-08.
+Updated: 2026-12-19.
 
 ## Purpose and scope
 
@@ -85,6 +85,12 @@ Flight Deck shows affected scope, evidence freshness, structural versus semantic
 Start with a system map, context for real apps and important routes, a small deterministic checker, and a concise impact assessment. Add detail as capabilities grow. Evaluate discovery success, missed impacts, stale references, recurrence, review effort, and downstream rework. Volume of documentation is not a success measure.
 
 Operator Memory's catalog and consult/build/update pattern are an optional implementation aid, not required infrastructure or authority. If adopted, shared governing knowledge remains available in the repository, and integration must respect approved decisions and publication boundaries.
+
+## Editorial review across changes
+
+Keep immediate technical corrections with the change that affects them. A separate reviewer can periodically read a complete user journey across several changes, using the current product and published guidance before consulting individual task descriptions. Look for duplicated instructions, stale steps, disproportionate coverage and missing connections. Consolidate or remove material while preserving decision history and checking inbound references.
+
+For example, three changes to invitation handling may warrant one revised troubleshooting section. An inaccurate access requirement still needs correction at the original acceptance boundary. A later editorial pass cannot waive it.
 
 ## Related documents
 

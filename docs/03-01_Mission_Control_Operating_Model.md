@@ -136,6 +136,12 @@ Findings connect to goals and other loops through normal triage and transfer. Ur
 
 Leadership provides capacity and decision rights for architectural stewardship. Evaluate the loop through consequential drift found and resolved, recurrence, downstream incidents and rework, and review effort; a high count of findings or automated refactors is not success by itself.
 
+### Capacity and coordination
+
+Leadership assigns decision rights where loops compete for the same resources or outcomes. Limit new work when recipients cannot absorb it or when additional changes would obscure the evidence needed to judge earlier ones. Preserve capacity for verification and recovery.
+
+System Health also examines how the organization operates. Repeated reversals, aging handoffs and controls that cost more than the risk they address deserve investigation. The owner can simplify or retire work under the same evidence and authority rules used to introduce it. See [Loop Coordination and System Stability](13_Loop_Coordination_and_System_Stability.md).
+
 ## Implementation through progressive enhancement
 
 Mission Control is adopted through progressive enhancement of the organization that exists today. A team can adapt a bounded area of work around goals, loop contracts, durable artifacts, evidence, and governed transfers while people continue performing the execution. Working loops create knowledge and evidence that guide further improvements and the addition of other loops.

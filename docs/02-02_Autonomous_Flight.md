@@ -56,6 +56,12 @@ Autonomous Flight separates three kinds of feedback loop:
 
 The product loop may propose changes to the other two. It does not own their authority.
 
+### How far ahead of feedback can execution run?
+
+Size each step and limit outstanding changes according to observation delay, confidence and reversibility. A loop that can immediately verify and undo a small change may have more latitude than one affecting a cohort whose outcome takes weeks to measure. When signals weaken, narrow the scope or hold further exposure under the [coordination contract](13_Loop_Coordination_and_System_Stability.md). Keep gathering evidence.
+
+The executing loop may propose revisions to its own procedure. A separate authority evaluates and adopts changes to its governing instructions. For consequential claims, an independent reviewer can first infer behavior from the diff and observed effects, then compare that account with the author's claims and the Goal Contract. Investigate discrepancies before relying on the summary.
+
 ### Substrate feedback within a goal
 
 An observed failure may reveal a product gap or a weakness in the environment that produces and verifies changes. When the same correction could recur, the active loop evaluates whether a better abstraction, type, boundary, removal, check, test, runtime invariant, or verification interface can eliminate or detect the failure class. A bounded improvement within the loop's authority may land with the change. A shared or consequential substrate change transfers to its owner or becomes a separate foundation goal.

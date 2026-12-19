@@ -26,6 +26,15 @@
 - **Propose:** [actions]
 - **Frozen:** [actions]
 
+## Coordination where applicable
+
+Use [Loop Coordination and System Stability](../docs/13_Loop_Coordination_and_System_Stability.md) for shared limits.
+
+- **Capacity:** [shared recipient, signal, limit, claim and release event]
+- **Writes:** [contested effect, compatible writers and decision owner]
+- **Feedback:** [observable outcome, delay, outstanding exposure limit and fallback if evidence is missing]
+- **Hold and release:** [automatic trigger, manual stop authority, safe in-flight work, recovery evidence, restart rule and owner]
+
 ## Stop, escalation, and rollback
 
 [Round bounds, capability gaps, unsafe signals, contention, rollback, and escalation recipient.]

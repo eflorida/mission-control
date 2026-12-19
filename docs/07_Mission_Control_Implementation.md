@@ -3,7 +3,7 @@
 ## Progressive enhancement from the organization you have
 
 Status: foundational implementation method and reusable worksheets, version 0.1.  
-Updated: 2026-09-21.  
+Updated: 2026-12-19.
 Audience: engineering leaders and the people who operate, evaluate, and receive engineering work.
 
 ## 1. Purpose and promise
@@ -304,9 +304,15 @@ Authoritative records and provenance:
 Recipient, transfer criteria, and acceptance responsibility:
 Return, reject, investigate, route, and escalation conditions:
 Budget, retry, stop, and recovery rules:
+Shared queue, unit, limit, reservation and release event:
+Contested effects, compatible writers and decision owner:
+Outcome signal, expected delay, exposure limit and missing-data response:
+Manual stop authority, in-flight actions, release evidence and restart authority:
 Coexistence with existing process and duplicate-action prevention:
 Knowledge maintenance owner and revalidation triggers:
 ```
+
+Apply [Loop Coordination and System Stability](13_Loop_Coordination_and_System_Stability.md) where the loop shares resources or acts before outcomes are observable. Walk through a busy day and a missing signal with the recipient. Use the answers to complete the applicable fields above.
 
 ### E. Evidence review and next decision
 

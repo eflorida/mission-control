@@ -1,3 +1,10 @@
+# Loop coordination and system stability — 2026-12-19
+
+- Added [Loop Coordination and System Stability](docs/13_Loop_Coordination_and_System_Stability.md) to govern shared capacity, competing writes, pending outcome evidence and safe recovery.
+- Aligned the operating and execution documents, operational state, implementation worksheet and Loop Contract template. Existing Landing and protected evaluation authority remain in force.
+- Extended System Health to consider loop interactions and retirement of controls. Distinguished immediate knowledge accuracy from editorial review across changes.
+- Updated navigation, suite alignment and the proposed book outline. These changes describe methodology and guidance only.
+
 # Operational State and Delivery Control — 2026-12-08
 
 Mission Control now distinguishes outcome, execution, delivery, evidence, decision, and exposure state and includes a repository-native operating kit derived from real project use.

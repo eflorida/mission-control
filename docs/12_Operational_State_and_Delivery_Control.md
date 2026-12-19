@@ -1,7 +1,7 @@
 # Operational State and Delivery Control
 
 Status: adopted methodology contract.
-Updated: 2026-12-08.
+Updated: 2026-12-19.
 
 ## Purpose
 
@@ -125,6 +125,12 @@ Material exposure changes require explicit entry and exit gates, approval author
 - signals that trigger pause or rollback;
 - ownership during the observation window; and
 - the evidence required for the next decision.
+
+## Recording a hold and release
+
+Record a [coordination hold](13_Loop_Coordination_and_System_Stability.md) against the affected queue, operation or exposure in its authoritative record. Capture scope, trigger, timestamp, evidence, owner, actions still permitted, affected claims and release rule. Link affected Goal States. A shared hold can prevent new starts while an existing round remains `running` to complete authorized recovery. Use `waiting` or `stopped` for a round only when that describes its actual state.
+
+Record the release decision, authority, time, verified conditions and remaining limits. Revalidate claims and stale evidence before retrying. Preserve the previous decision in history. Delivery and exposure change only when the corresponding effects are verified.
 
 ## Automation progression
 
