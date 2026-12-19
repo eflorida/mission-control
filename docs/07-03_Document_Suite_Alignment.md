@@ -108,6 +108,10 @@ The suite prefers deterministic constraint placement when the decision is reliab
 
 [The Codex documentation-health mission](10_Codex_Mission_Documentation_Health.md) applies this contract to the personal website monorepo. It is a proposed repository mission for local registration and prioritization, not evidence that implementation has occurred.
 
+## Shared loop coordination model
+
+[Loop Coordination and System Stability](13_Loop_Coordination_and_System_Stability.md) owns shared capacity limits, competing writes, delayed feedback and stop and recovery rules. Loop Architecture applies them to each relevant contract. Autonomous Flight bounds action while observations are pending. Operational State records holds and releases. Flight Deck displays these records, and System Health investigates recurring patterns. None of these roles grants new Landing authority.
+
 ## Repository navigation
 
 The top-level [README](../README.md) provides the general overview and recommended entry path. The [Document Index](INDEX.md) maps every maintained file to its title, role, and brief description. [Repository-Native Mission Control](../guides/Repository-Native-Mission-Control.md), the [templates](../templates/README.md), and the [reference loops](../reference/loops/README.md) apply the canonical model without redefining it. The index owns navigation metadata; the methodology documents own their respective concepts and contracts.

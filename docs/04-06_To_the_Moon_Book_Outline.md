@@ -168,6 +168,12 @@ Explain how a collection of useful loops can grow into an organization-wide oper
 
 Include the progression from repository-native contracts and receipts to validation, generated portfolio views, event-driven agent operation, and Flight Deck. Preserve explicit roles, delegation, release authority, rollback, and observation as throughput grows.
 
+### 18. When delivery outruns learning
+
+Follow three teams that each reserve the same four review slots. Then remove the review bottleneck and show how a second problem emerges when several onboarding experiments change the same customer journey before results arrive. Ask readers which work they would pause, which evidence they would protect and what they would keep running.
+
+Use [Loop Coordination and System Stability](13_Loop_Coordination_and_System_Stability.md) to build a shared capacity and feedback policy. Close with a control the team can retire and the evidence that makes removal responsible.
+
 ## Companion tools and narrative devices
 
 The five implementation worksheets should be available as downloadable Markdown and usable in existing work systems. The book should remain actionable without a proprietary implementation product.

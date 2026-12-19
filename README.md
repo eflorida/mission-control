@@ -36,6 +36,7 @@ Plans and tasks are revisable routes. They do not define the outcome. Agents may
 | [Autonomous Flight](docs/02-02_Autonomous_Flight.md) | Execution model for valid runs, bounded rounds, evaluation, authority, and candidate completion. |
 | [Agentic Loop Architecture](docs/05-04_Agentic_Loop_Architecture.md) | Reusable loop contracts, evaluation surfaces, durable control state, and readiness. |
 | [Operational State and Delivery Control](docs/12_Operational_State_and_Delivery_Control.md) | Multidimensional state, roles, accepted handoffs, delivery transitions, evidence bundles, and automation progression. |
+| [Loop Coordination and System Stability](docs/13_Loop_Coordination_and_System_Stability.md) | Shared capacity, competing writes, delayed feedback, stop and recovery decisions. |
 | [Mission Control Implementation](docs/07_Mission_Control_Implementation.md) | Progressive adoption method, readiness analysis, worksheets, and operating guidance. |
 | [Product Feature Discovery Brief](docs/11_Product_Feature_Discovery_Brief.md) | Evidence-first Product discovery contract, AI boundaries, review rubric, and template. |
 | [Document Suite Alignment](docs/07-03_Document_Suite_Alignment.md) | Shared definitions and responsibilities across the suite. |

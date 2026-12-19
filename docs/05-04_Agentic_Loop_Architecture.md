@@ -29,7 +29,8 @@ Expanded semantics:
 Goal + Context + Verified Baseline -> Work -> Evaluate Floor and Direction -> Artifact + Evidence -> Next Gap | Escalation | Candidate Landing
 
 A Loop Contract defines:
-- Accepted inputs and referenced Goal Contract
+- One observable purpose, accepted inputs and referenced Goal Contract
+- Applicable [shared capacity, write ownership and feedback limits](13_Loop_Coordination_and_System_Stability.md), including hold and release authority
 - Required context and preflight conditions
 - Permitted operations and mutation boundaries
 - Applicable engineering-substrate constraints and verification interfaces
@@ -184,6 +185,10 @@ For repair, protect the tests, interfaces, approved scenarios, and architectural
 A weekly review of the previous week's PRs is a practical initial cadence. The review can start as a human-owned triage of agent-produced findings, then add repository and runtime evidence and event-triggered checks where warranted. Monitor finding quality, time to disposition, recurrence, consequential rework, and total review cost; do not reward volume of tickets or edits.
 
 See [Mission Control Implementation](07_Mission_Control_Implementation.md) for selection, worksheets, and evidence-based enhancement decisions.
+
+### System Health across loops
+
+Review shared queues and decisions across the same observation window. Trace repeated reversals to the competing objectives and owners. Compare work admitted with work accepted and identify changes still awaiting outcome evidence. Route confirmed problems to the owner of the affected policy or resource. Include simplification and retirement in the available dispositions, and verify that the protection or outcome still holds after removal.
 
 ## Industry validation
 
